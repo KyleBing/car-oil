@@ -804,30 +804,31 @@ body {
     background-color: #262626;
     color: white;
   }
-}
-.button {
-  background-color: #333;
-  border-color: #4d4d4d;
-  color: white;
-}
 
-.result-list {
-  border: 1px solid #4d4d4d;
-}
-.result-list .result-list-item {
-  background-color: #262626;
-  align-items: center;
-}
-.result-list .result-list-item .index {
-  margin-right: 10px;
-}
-.result-list .result-list-item .section > div {
-  white-space: nowrap;
-}
-.result-list .result-list-item:hover {
-  background-color: #474747;
-}
+  .button {
+    background-color: #333;
+    border-color: #4d4d4d;
+    color: white;
+  }
 
-.result {
-  color: white !important;
+  .result-list {
+    border: 1px solid #4d4d4d;
+  }
+  .result-list .result-list-item {
+    background-color: #262626;
+    align-items: center;
+  }
+  .result-list .result-list-item .index {
+    margin-right: 10px;
+  }
+  .result-list .result-list-item .section > div {
+    white-space: nowrap;
+  }
+  .result-list .result-list-item:hover {
+    background-color: #474747;
+  }
+
+  .result {
+    color: white !important;
+  }
 }
