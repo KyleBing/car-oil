@@ -1,0 +1,55 @@
+.result-list{
+  margin-top: 40px;
+  @include border-radius(10px);
+  width: 750px;
+  max-height: 400px;
+  overflow: auto;
+  border: 1px solid $color-border;
+  .result-list-item{
+    font-size: $fz-m;
+    background-color: white;
+    margin-bottom: 1px;
+    padding: 5px 20px;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    cursor: pointer;
+    .section{
+      display: flex;
+      > div{
+        white-space: nowrap;
+      }
+    }
+
+
+    .delete{
+      color: $red;
+    }
+    .index{
+      color: $green;
+      margin-right: 10px;
+    }
+    .oil-cost{}
+    .oil-price{}
+    .distance{}
+    .highway-cost{}
+    &:hover{
+      background-color: $text-main;
+      color: white;
+    }
+    &:last-child{
+      margin-bottom: 0;
+    }
+  }
+}
+
+.text-blue{color: $blue;}
+.text-orange{color: $orange;}
+.text-green{color: $green;}
+.text-red{color: $red;}
+.text-magenta{color: $magenta;}
+.text-cyan{color: $cyan;}
+
+.text-bold{
+  font-weight: bold;
+}

@@ -3,6 +3,7 @@
 @import "utility";
 @import "gutter";
 @import "font";
+@import "result-list";
 
 body{
   font-size: 18px;
@@ -19,6 +20,7 @@ body{
 }
 
 .content{
+  padding: 30px;
   display: flex;
   flex-flow: row nowrap;
   align-items: center;
@@ -157,6 +159,21 @@ body{
     }
   }
 
+}
+.button{
+  background-color: white;
+  min-width: 100px;
+  font-size: $fz-m;
+  border: 1px solid $color-border;
+  padding: 5px 10px;
+  @include border-radius(5px);
+  @extend .btn-like;
+  text-align: center;
+  //&:hover{
+  //  background-color: $text-main;
+  //  color: white;
+  //  border-color: $text-main;
+  //}
 }
 
 

@@ -10,6 +10,8 @@ let app = new Vue({
 
         result: 0,  // 总花费
 
+        resultList: [],
+
         insets: {
             height: 800,
             width: 1920
@@ -33,6 +35,35 @@ let app = new Vue({
         }
     },
     methods: {
+
+        // 使用当前记录的配置
+        applyCurrentResultConfig(resultInfo){
+            this.oilCost100km = Number(resultInfo.oilCost100km) || 0
+            this.oilPrise = Number(resultInfo.oilPrise) || 0
+            this.distance = Number(resultInfo.distance) || 0
+            this.highroadCost = Number(resultInfo.highroadCost) || 0
+            this.result = Number(resultInfo.result) || 0
+        },
+
+        // 添加当前记录到结果集
+        addResult(){
+            this.resultList.unshift({
+                oilCost100km: this.oilCost100km,
+                oilPrise: this.oilPrise,
+                distance: this.distance,
+                highroadCost: this.highroadCost,
+                result: this.result,
+            })
+            this.saveConfig()
+        },
+
+        // 删除记录
+        deleteRecord(recordIndex){
+            this.resultList.splice(recordIndex,1)
+            this.saveConfig()
+        },
+
+        // 计算结果
         compute() {
             this.oilCost100km = this.oilCost100km || 0
             this.oilPrise = this.oilPrise || 0
@@ -56,6 +87,8 @@ let app = new Vue({
                 this.distance = savedConfig.distance
                 this.highroadCost = savedConfig.highroadCost
                 this.result = savedConfig.result
+
+                this.resultList = savedConfig.resultList || []
             }
         }
     },

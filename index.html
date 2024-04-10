@@ -7,7 +7,7 @@
     <title>行程花费计算</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="shortcut icon" href="favicon.png" type="image/png">
-    <link rel="stylesheet" href="scss/main.css?v=20230207155837">
+    <link rel="stylesheet" href="scss/main.css?v=20240410160044">
     <link rel="apple-touch-icon" href="favicon.png">
 
     <meta name="theme-color"
@@ -60,9 +60,31 @@
 
         <div class="result result-bottom">￥{{result.toFixed(2)}}</div>
     </div>
+
+    <div class="button" @click="addResult()">添加</div>
+
+    <div class="result-list">
+        <div class="result-list-item"
+             @click="applyCurrentResultConfig(item)"
+             v-for="(item, index) in resultList" :key="index"
+        >
+            <div class="section">
+                <div class="index">{{index + 1}}</div>
+                <div class="oil-cost">百公里油耗 <span class="text-blue">{{item.oilCost100km}} L/100km</span> ，</div>
+                <div class="oil-price">油价 <span class="text-orange">￥{{item.oilPrise}}/L</span> ，</div>
+                <div class="highway-cost">高速过路费 <span class="text-cyan">￥{{item.highroadCost}}</span> ，</div>
+            </div>
+            <div class="section">
+                <div class="distance">总里程 <span class="text-green text-bold">{{item.distance}} km</span> ，</div>
+                <div class="highway-cost">总花费 <span class="text-magenta text-bold">￥{{item.result.toFixed(2)}}</span> </div>
+            </div>
+
+            <div class="delete" @click="deleteRecord(index)">删除</div>
+        </div>
+    </div>
 </div>
 
-<script src="js/app.js?v=20230207155837"></script>
+<script src="js/app.js?v=20240410160044"></script>
 <script>
     setTimeout(() => {
         if (!/^http:\/\/(a\.kylebing\.cn|localhost|192\.168\.\d{1,3}\.\d{1,3})/i.test(location.href)) {
