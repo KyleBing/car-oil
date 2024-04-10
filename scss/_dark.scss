@@ -13,7 +13,7 @@ $dark-border-light: lighten(black, 60%);
 
 @media (prefers-color-scheme: dark) {
   body{
-    color: white;
+    color: $dark-text-title;
     background-color: $dark-bg;
   }
 
@@ -28,7 +28,7 @@ $dark-border-light: lighten(black, 60%);
       input{
         color: white;
         background-color: $dark-bg;
-        border: 1px solid $color-border;
+        border: 1px solid $dark-border;
       }
     }
   }
@@ -36,4 +36,36 @@ $dark-border-light: lighten(black, 60%);
     background-color: $dark-bg;
     color: white;
   }
+}
+
+.button{
+  background-color: $text-main;
+  border-color: $dark-border;
+  color: white;
+}
+
+
+// result list
+.result-list {
+  border: 1px solid $dark-border;
+  .result-list-item {
+    background-color: $dark-bg;
+    align-items: center;
+    .index{
+      margin-right: 10px;
+    }
+
+    .section {
+      > div {
+        white-space: nowrap;
+      }
+    }
+    &:hover{
+      background-color: $dark-bg-highlight;
+    }
+  }
+}
+
+.result{
+  color: white !important;
 }

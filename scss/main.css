@@ -695,7 +695,7 @@ body {
   text-align: left;
   font-family: "JetBrains", sans-serif;
   font-size: 50px;
-  width: 200px;
+  width: 250px;
 }
 .result.result-top {
   display: none;
@@ -786,7 +786,7 @@ body {
 
 @media (prefers-color-scheme: dark) {
   body {
-    color: white;
+    color: #bfbfbf;
     background-color: #262626;
   }
 
@@ -797,11 +797,37 @@ body {
   .form .form-item input {
     color: white;
     background-color: #262626;
-    border: 1px solid #dadada;
+    border: 1px solid #4d4d4d;
   }
 
   .btn {
     background-color: #262626;
     color: white;
   }
+}
+.button {
+  background-color: #333;
+  border-color: #4d4d4d;
+  color: white;
+}
+
+.result-list {
+  border: 1px solid #4d4d4d;
+}
+.result-list .result-list-item {
+  background-color: #262626;
+  align-items: center;
+}
+.result-list .result-list-item .index {
+  margin-right: 10px;
+}
+.result-list .result-list-item .section > div {
+  white-space: nowrap;
+}
+.result-list .result-list-item:hover {
+  background-color: #474747;
+}
+
+.result {
+  color: white !important;
 }
