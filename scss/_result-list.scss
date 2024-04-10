@@ -53,3 +53,23 @@
 .text-bold{
   font-weight: bold;
 }
+
+@media (max-width: 450px) {
+  .result-list {
+    width: 100%;
+    .result-list-item {
+      padding: 5px 10px;
+      align-items: center;
+      .index{
+        margin-right: 10px;
+      }
+      .section {
+        display: block;
+
+        > div {
+          white-space: nowrap;
+        }
+      }
+    }
+  }
+}

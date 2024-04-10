@@ -588,6 +588,24 @@ tt {
   font-weight: bold;
 }
 
+@media (max-width: 450px) {
+  .result-list {
+    width: 100%;
+  }
+  .result-list .result-list-item {
+    padding: 5px 10px;
+    align-items: center;
+  }
+  .result-list .result-list-item .index {
+    margin-right: 10px;
+  }
+  .result-list .result-list-item .section {
+    display: block;
+  }
+  .result-list .result-list-item .section > div {
+    white-space: nowrap;
+  }
+}
 body {
   font-size: 18px;
   background-color: #eeeeee;
