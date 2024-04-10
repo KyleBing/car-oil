@@ -63,7 +63,7 @@
 
     <div class="button" @click="addResult()">添加</div>
 
-    <div class="result-list">
+    <div class="result-list" v-if="resultList && resultList.length > 0">
         <div class="result-list-item"
              @click="applyCurrentResultConfig(item)"
              v-for="(item, index) in resultList" :key="index"
